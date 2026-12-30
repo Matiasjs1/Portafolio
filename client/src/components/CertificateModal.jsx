@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Lock, X, Download, ExternalLink } from 'lucide-react'
+import { FileText, X, Download, ExternalLink } from 'lucide-react'
 import { useLanguage } from '../i18n/useLanguage.js'
 
 function CertificateModal({ course, onClose }) {
@@ -18,21 +18,25 @@ function CertificateModal({ course, onClose }) {
       .then((r) => {
         if (!active) return
         const type = r.headers.get('content-type') || ''
-        // Vite dev sirve index.html (content-type text/html) para rutas inexistentes,
-        // por eso distinguimos: un PDF/imagen real nunca es text/html.
         if (r.ok && !type.includes('text/html')) {
           setStatus('ok')
         } else {
           setStatus('missing')
         }
       })
-      .catch(() => { if (active) setStatus('missing') })
-    return () => { active = false }
+      .catch(() => {
+        if (active) setStatus('missing')
+      })
+    return () => {
+      active = false
+    }
   }, [course])
 
   useEffect(() => {
     if (!course) return
-    const onKeyDown = (e) => { if (e.key === 'Escape') onClose() }
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') onClose()
+    }
     window.addEventListener('keydown', onKeyDown)
     document.body.style.overflow = 'hidden'
     return () => {
@@ -58,17 +62,18 @@ function CertificateModal({ course, onClose }) {
               {extended ? ` · ${extended}` : ''}
             </p>
           </div>
-          <button className="modal-close" onClick={onClose} aria-label={t.projects.close}><X size={18} /></button>
+          <button className="modal-close" onClick={onClose} aria-label={t.projects.close}>
+            <X size={18} />
+          </button>
         </div>
         <div className="modal-body">
           {status === 'loading' && <p className="cert-status">{t.cert.loading}</p>}
 
           {status === 'missing' && (
             <div className="cert-empty">
-              <Lock size={54} stroke="var(--accent)" aria-hidden="true" />
-              <h4>{t.cert.comingSoonTitle}</h4>
-              <p>{t.cert.comingSoonBody}</p>
-              {course.cert && <code className="cert-path">{course.cert}</code>}
+              <FileText size={48} stroke="var(--accent)" aria-hidden="true" />
+              <h4>{t.cert.unavailableTitle}</h4>
+              <p>{t.cert.unavailableBody}</p>
             </div>
           )}
 

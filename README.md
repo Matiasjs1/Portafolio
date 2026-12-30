@@ -43,7 +43,7 @@ client/
 │   │   └── ...             # avatar, iconos, etc.
 │   └── pdf/
 │       ├── certs/          # certificados de cursos (PDF descargables)
-│       └── Curriculum Vitae - Matias Sesto.pdf
+│       └── CV-Matias-Sesto.pdf
 └── src/
     ├── App.jsx             # rutas, ScrollToTop, footer, idioma
     ├── i18n.js             # textos EN/ES + detección de idioma

@@ -1,19 +1,11 @@
 import { useEffect, useState } from "react"
 
 export default function useTheme() {
-  const [theme, setTheme] = useState("dark")
-
-  useEffect(() => {
+  const [theme, setTheme] = useState(() => {
     const saved = localStorage.getItem("theme")
-
-    if (saved) {
-      setTheme(saved)
-      return
-    }
-
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches
-    setTheme(prefersDark ? "dark" : "light")
-  }, [])
+    if (saved === "light" || saved === "dark") return saved
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
+  })
 
   useEffect(() => {
     const html = document.documentElement

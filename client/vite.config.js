@@ -1,7 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { writeFileSync, mkdirSync, readFileSync, unlinkSync } from 'node:fs'
-import { join } from 'node:path'
+import { writeFileSync, mkdirSync, readFileSync, unlinkSync, realpathSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+// Resuelve symlinks/junctions en Windows para que Vite coincida con la ruta real de Node.
+const rootDir = realpathSync(dirname(fileURLToPath(import.meta.url)))
 
 // Base del sitio. Cambiá acá (o en .env VITE_SITE_URL) cuando tengas dominio propio.
 const SITE_URL = (process.env.VITE_SITE_URL || 'https://msesto.dev').replace(/\/$/, '')
@@ -15,7 +19,7 @@ function seoPlugin() {
       return html.replaceAll('__SITE_URL__', SITE_URL)
     },
     closeBundle() {
-      const outDir = 'dist'
+      const outDir = join(rootDir, 'dist')
       mkdirSync(outDir, { recursive: true })
 
       writeFileSync(join(outDir, 'robots.txt'),
@@ -44,7 +48,7 @@ function inlineEntryCss() {
     name: 'inline-entry-css',
     apply: 'build',
     closeBundle() {
-      const outDir = 'dist'
+      const outDir = join(rootDir, 'dist')
       const indexPath = join(outDir, 'index.html')
       let html = readFileSync(indexPath, 'utf-8')
       const styles = []
@@ -70,5 +74,6 @@ function inlineEntryCss() {
 }
 
 export default defineConfig({
+  root: rootDir,
   plugins: [react(), seoPlugin(), inlineEntryCss()],
 })

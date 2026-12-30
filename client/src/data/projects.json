@@ -3,14 +3,17 @@
     {
       "id": 2,
       "name": "Animedle",
+      "featured": true,
+      "team": false,
+      "categories": ["fullstack"],
       "skills": [
         "React",
+        "Node.js",
         "Express",
         "MongoDB",
-        "Node.js",
         "Vite"
       ],
-      "description": "Wordle-style anime guessing game with multiple modes. Progressive hints, daily challenge, statistics, streaks. Full-stack with shared MongoDB collections (anime/character data).",
+      "description": "Daily anime guessing platform in production with 6 game modes, progressive hints and real-time multiplayer rooms.",
       "repository": "https://github.com/Matiasjs1/animedle-mirror",
       "url": "https://www.animedle.lat",
       "video": "",
@@ -20,152 +23,69 @@
         "/img/screens/animedle-screens/screen3.png",
         "/img/screens/animedle-screens/screen4.png",
         "/img/screens/animedle-screens/screen5.png"
-      ],
-      "challenge": "Anime fans had no daily guessing game that covered both series and characters, with progressive hints.",
-      "impact": "A daily guessing platform in production (animedle.lat) with 6 modes: Classic (anime and character, color-proximity table), Emoji (4 revealable emojis), Opening (audio clips), Pixel (progressively de-pixelated image), Silhouette, and VS multiplayer in real time (rooms). MERN stack, ES/EN/PT, sakura-petal Easter egg, in-app updates panel, sharing DB with AnimeLink."
+      ]
     },
     {
       "id": 3,
       "name": "Deb8",
+      "featured": true,
+      "team": true,
+      "categories": ["fullstack"],
       "skills": [
         "React",
-        "MongoDB",
         "Node.js",
-        "Express"
+        "Express",
+        "MongoDB"
       ],
-      "description": "Web platform for formal, respectful debate. Text and voice debates between 2-4 people, with moderation, sanctions and personal statistics.",
+      "description": "Formal text and voice debate platform for 2-4 participants with moderation, voting sanctions and user statistics.",
       "repository": "https://github.com/Matiasjs1/deb8",
       "url": "https://deb8-6p72.onrender.com/",
       "video": "https://www.youtube.com/embed/Zx_KFn8JMaY?si=QQaVQBEq2bo8y0na",
       "images": [
-        "/img/screens/deb8-screens/screen1.png",
-        "/img/screens/deb8-screens/screen2.png",
         "/img/screens/deb8-screens/screen3.png",
         "/img/screens/deb8-screens/screen4.png",
-        "/img/screens/deb8-screens/screen5.png"
-      ],
-      "challenge": "Online arguments become chaotic and aggressive, so a formal debating space was needed.",
-      "impact": "A web app for text and voice debates between 2-4 people, with moderation, unanimous expulsion voting, sanctions and personal stats (proyecto integrador 2025)."
+        "/img/screens/deb8-screens/screen2.png",
+        "/img/screens/deb8-screens/screen5.png",
+        "/img/screens/deb8-screens/screen1.png"
+      ]
     },
     {
       "id": 5,
       "name": "Paintball",
+      "featured": true,
+      "team": false,
+      "categories": ["fullstack"],
       "skills": [
-        "HTML",
-        "CSS",
-        "JavaScript",
         "PHP",
-        "MySQL"
+        "MySQL",
+        "JavaScript",
+        "HTML",
+        "CSS"
       ],
-      "description": "Online reservation system for paintball fields with real-time scheduling, duplicate booking prevention, payment integration, and admin panel.",
+      "description": "Online court booking system built for a real paintball venue with clash prevention, pricing and online payments.",
       "repository": "https://github.com/Matiasjs1/Reservas-Paintball",
       "url": "http://reservas-paintball.free.nf/",
       "video": "",
       "images": [
-        "/img/screens/paintball-screens/screen1.png",
         "/img/screens/paintball-screens/screen2.png",
+        "/img/screens/paintball-screens/screen5.png",
         "/img/screens/paintball-screens/screen3.png",
         "/img/screens/paintball-screens/screen4.png",
-        "/img/screens/paintball-screens/screen5.png"
-      ],
-      "challenge": "A real paintball field (running since 2010) booked its 3 courts by phone, causing double bookings and chaos on weekends.",
-      "impact": "A reservation platform with user accounts, per-court scheduling (date/time), pricing by capacity, and online payment — used in place of manual phone booking."
-    },
-    {
-      "id": 1,
-      "name": "Animelink",
-      "skills": [
-        "React",
-        "Express",
-        "MongoDB",
-        "Node.js",
-        "Vite"
-      ],
-      "description": "Daily Connections-style puzzle game for anime fans. 3x3 grid, group 9 items into 3 hidden categories. Daily puzzles, archive, stats, streaks, hints. Shares MongoDB with Animedle.",
-      "repository": "https://github.com/Matiasjs1/animelink-mirror",
-      "url": "https://www.animelink.lat",
-      "video": "",
-      "images": [
-        "/img/screens/animelink-screens/screen1.png",
-        "/img/screens/animelink-screens/screen2.png",
-        "/img/screens/animelink-screens/screen3.png",
-        "/img/screens/animelink-screens/screen4.png",
-        "/img/screens/animelink-screens/screen5.png"
-      ],
-      "challenge": "Anime fans had no daily NYT-Connections-style puzzle: group 9 items into 3 hidden categories, one fresh puzzle each day.",
-      "impact": "A daily Connections clone in production (animelink.lat) with a 3x3 grid, a 2/3 proximity hint, one hint per round, 4 dragon-ball lives, anime and character modes, an archive to replay any day, stats and streaks. Full MERN monorepo (React 18 + Vite 5, Express + MongoDB), i18n ES/EN/PT, deployed on Vercel + Render, sharing the database with Animedle."
-    },
-    {
-      "id": 6,
-      "name": "Plant It",
-      "skills": [
-        "React",
-        "MongoDB",
-        "Node.js",
-        "Express",
-        "Arduino"
-      ],
-      "description": "A sustainability project combining an Arduino ESP32 plant-monitor with a MERN web app to manage plant care and promote greener habits.",
-      "repository": "https://github.com/felig76/Plant-It",
-      "url": "",
-      "video": "https://www.youtube.com/embed/MwUX9WhQYhI?si=Zk5Od4qNpNr31HjI",
-      "images": [
-        "/img/screens/plantit-screens/screen1.png",
-        "/img/screens/plantit-screens/screen2.png",
-        "/img/screens/plantit-screens/screen3.png"
-      ],
-      "challenge": "Caring for plants is guesswork without live readings of their conditions, and green habits lack an accessible tool.",
-      "impact": "An Arduino ESP32 sensor node (temperature/humidity, light, soil-moisture probe) streams plant conditions over WiFi to a MERN web app (React, Express, MongoDB, Node.js) that manages plant care and greener habits. Semifinalist in Samsung's Solve for Tomorrow."
-    },
-    {
-      "id": 4,
-      "name": "JBrain",
-      "skills": [
-        "Java",
-        "MySQL",
-        "Swing"
-      ],
-      "description": "Educational quiz game with teacher and student roles, customizable features, user accounts, and persistent results stored in a database.",
-      "repository": "https://github.com/Matiasjs1/JBrain",
-      "url": "",
-      "video": "",
-      "images": [
-        "/img/screens/jbrain-screens/screen1.png",
-        "/img/screens/jbrain-screens/screen2.png",
-        "/img/screens/jbrain-screens/screen3.png",
-        "/img/screens/jbrain-screens/screen4.png"
-      ],
-      "challenge": "Teachers needed a fun quiz tool with roles for students and teachers.",
-      "impact": "An educational quiz game with customizable features, user accounts and persistent results in a MySQL database."
-    },
-    {
-      "id": 8,
-      "name": "First Chatbot",
-      "skills": [
-        "Python",
-        "Streamlit",
-        "Groq API"
-      ],
-      "description": "Streamlit chat app powered by Groq's LLM API. Sidebar model picker, streaming responses, in-session chat history.",
-      "repository": "https://github.com/Matiasjs1/first-chatbot",
-      "url": "https://first-chatbot-mjs.streamlit.app/",
-      "video": "",
-      "images": [
-        "/img/screens/chatbot-screens/screen1.png",
-        "/img/screens/chatbot-screens/screen2.png"
-      ],
-      "challenge": "Chatting with an LLM from the browser with zero setup.",
-      "impact": "A deployable Streamlit chatbot that streams responses from Groq models (Llama 3.3 70B, Llama 3.1 8B, Gemma 2), with a sidebar model selector and in-session conversation history."
+        "/img/screens/paintball-screens/screen1.png"
+      ]
     },
     {
       "id": 9,
       "name": "Coppay",
+      "featured": true,
+      "team": true,
+      "categories": ["blockchain"],
       "skills": [
         "Solidity",
         "Foundry",
         "OpenZeppelin"
       ],
-      "description": "Decentralized platform for school cooperatives (CABA) where families donate, audit on-chain and propose/vote improvements. A team project with the ETH Kipu Foundation and CABA technical-school students.",
+      "description": "On-chain transparency and voting smart contracts for CABA school cooperatives, built with the ETH Kipu Foundation.",
       "repository": "https://github.com/coppaykipu/coppay-core",
       "url": "",
       "video": "",
@@ -174,13 +94,79 @@
         "/img/screens/coppay-screens/screen2.png",
         "/img/screens/coppay-screens/screen3.png",
         "/img/screens/coppay-screens/screen4.png"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Plant It",
+      "featured": true,
+      "team": true,
+      "categories": ["fullstack", "blockchain"],
+      "skills": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Express",
+        "Arduino"
       ],
-      "challenge": "School cooperative funds are opaque and easily corrupted: little transparency, no community say in how the money is spent.",
-      "impact": "Four Solidity 0.8.26 contracts (AccessControl, FirstRound, SecondRound, Vault): two voting rounds, double-voting prevention, quadratic voting and budget locking. My role was the FirstRound contract: proposal creation, a 7-day voting window, the 50% threshold and double-voting prevention (ETH Kipu professional practicum, team project)."
+      "description": "ESP32 plant-monitoring sensor paired with a MERN web app. Semifinalist in Samsung Solve for Tomorrow.",
+      "repository": "https://github.com/felig76/Plant-It",
+      "url": "",
+      "video": "https://www.youtube.com/embed/MwUX9WhQYhI?si=Zk5Od4qNpNr31HjI",
+      "images": [
+        "/img/screens/plantit-screens/screen1.png",
+        "/img/screens/plantit-screens/screen2.png",
+        "/img/screens/plantit-screens/screen3.png"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "First Chatbot",
+      "featured": false,
+      "team": false,
+      "categories": ["other"],
+      "skills": [
+        "Python",
+        "Streamlit",
+        "Groq API"
+      ],
+      "description": "Streaming LLM chat web app built with Streamlit and Groq API with sidebar model selector and session history.",
+      "repository": "https://github.com/Matiasjs1/first-chatbot",
+      "url": "https://first-chatbot-mjs.streamlit.app/",
+      "video": "",
+      "images": [
+        "/img/screens/chatbot-screens/screen1.png",
+        "/img/screens/chatbot-screens/screen2.png"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "JBrain",
+      "featured": false,
+      "team": true,
+      "categories": ["other"],
+      "skills": [
+        "Java",
+        "MySQL",
+        "Swing"
+      ],
+      "description": "Desktop educational quiz platform with teacher and student roles, custom quizzes and MySQL score persistence.",
+      "repository": "https://github.com/Matiasjs1/JBrain",
+      "url": "",
+      "video": "",
+      "images": [
+        "/img/screens/jbrain-screens/screen1.png",
+        "/img/screens/jbrain-screens/screen2.png",
+        "/img/screens/jbrain-screens/screen3.png",
+        "/img/screens/jbrain-screens/screen4.png"
+      ]
     },
     {
       "id": 7,
       "name": "MAYCO",
+      "featured": false,
+      "team": false,
+      "categories": ["fullstack"],
       "skills": [
         "PHP",
         "MySQL",
@@ -188,7 +174,7 @@
         "HTML",
         "CSS"
       ],
-      "description": "Logistics management system for shipping company: driver management, delivery tracking, returns, dispatch workflows. Custom PHP + MySQL with vanilla JS frontend.",
+      "description": "Logistics web app for managing drivers, shipment dispatches, delivery tracking and returns with role-based views.",
       "repository": "https://github.com/Matiasjs1/MAYCO",
       "url": "",
       "video": "",
@@ -198,9 +184,7 @@
         "/img/screens/mayco-screens/screen3.png",
         "/img/screens/mayco-screens/screen4.png",
         "/img/screens/mayco-screens/screen5.png"
-      ],
-      "challenge": "A shipping company managed drivers, deliveries and returns on paper, with no central system.",
-      "impact": "A full CRUD logistics app: driver registry (id, DNI, age, salary), delivery dispatch, shipment tracking and returns, with role-based PHP pages."
+      ]
     }
   ]
 }
