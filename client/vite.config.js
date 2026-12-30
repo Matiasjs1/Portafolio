@@ -4,8 +4,15 @@ import { writeFileSync, mkdirSync, readFileSync, unlinkSync, realpathSync } from
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-// Resuelve symlinks/junctions en Windows para que Vite coincida con la ruta real de Node.
+// Resuelve symlinks/junctions en Windows para que Vite y el optimizador de deps coincidan con la ruta real.
 const rootDir = realpathSync(dirname(fileURLToPath(import.meta.url)))
+try {
+  if (realpathSync(process.cwd()) === rootDir && process.cwd() !== rootDir) {
+    process.chdir(rootDir)
+  }
+} catch {
+  // Ignorar si el cwd no es resoluble
+}
 
 // Base del sitio. Cambiá acá (o en .env VITE_SITE_URL) cuando tengas dominio propio.
 const SITE_URL = (process.env.VITE_SITE_URL || 'https://msesto.dev').replace(/\/$/, '')
